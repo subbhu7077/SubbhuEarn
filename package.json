@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "subbhuearn",
   "version": "1.0.0",
   "description": "",
@@ -7,6 +8,15 @@
   "start": "node index.js",
   "test": "echo \"Error: no test specified\" && exit 1"
 },,
+=======
+  "name": "miniapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+>>>>>>> 283e009 (First Mini App)
   "keywords": [],
   "author": "",
   "license": "ISC",
