@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subbhu Earn</title>
+<style>
+body{
+background:#0f172a;
+color:white;
+font-family:Arial,sans-serif;
+text-align:center;
+padding:20px;
+}
+.card{
+background:#1e293b;
+padding:20px;
+border-radius:15px;
+margin:15px 0;
+}
+button{
+background:#22c55e;
+color:white;
+border:none;
+padding:12px 20px;
+border-radius:10px;
+font-size:16px;
+margin:8px;
+}
+</style>
+</head>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<body>
+
+<h1>💰 Subbhu Earn</h1>
+
+<div class="card">
+<h2>Coins: <span id="coin">0</span></h2>
+<button onclick="earn()">🎁 Daily Reward</button>
+</div>
+
+<div class="card">
+<button>👥 Refer & Earn</button>
+<button>📺 Watch Ads</button>
+<button>🎡 Lucky Spin</button>
+<button>💸 Withdraw</button>
+</div>
+
+<script>
+let coin=0;
+function earn(){
+coin+=100;
+document.getElementById("coin").innerText=coin;
+}
+</script>
+
+</body>
+</html>
